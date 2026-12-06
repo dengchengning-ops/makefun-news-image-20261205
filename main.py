@@ -1,0 +1,17 @@
+"""make.fun entry: Sum up 5 December's world news in one image.
+
+Deterministic, no network: copies the prepared image in this repo
+(entry.png) to /output/entry.png. Run twice -> same bytes.
+"""
+import shutil
+from pathlib import Path
+
+SRC = Path(__file__).resolve().parent / "entry.png"
+DST = Path("/output/entry.png")
+
+def main() -> None:
+    DST.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(SRC, DST)
+
+if __name__ == "__main__":
+    main()
