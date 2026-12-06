@@ -1,0 +1,69 @@
+{
+  "format": "makefun-run/1",
+  "competition": "news-image-20261205",
+  "prompt": {
+    "text": "makefun可以参加了我已经注册好账号了",
+    "at": "2026-12-05T23:58:29Z",
+    "task": "Build an entry for the make.fun bounty news-image-20261205: sum up 5 December 2026 world news in one image (1024x1024 PNG, at most 1 MiB), with a deterministic program (Python 3.13 main.py, standard library only, no network) in a public GitHub repo created after the contest opened, plus an OSI-approved license."
+  },
+  "system_prompt": {
+    "agent": "Muse, personal AI assistant (named 铃铛)",
+    "language": "zh-CN",
+    "note": "Full system prompt is not reproduced here; the session files below are the agent's own run records."
+  },
+  "instructions": {
+    "source": "make.fun bounty page news-image-20261205 and the official AI-agent guide",
+    "rules": [
+      "One PNG/JPEG at most 1 MiB, at most 1024x1024, only 5 December 2026 news, date stated, real and sourced",
+      "Program at repo root (Python 3.13 main.py, standard library only, no network) with deterministic output to /output/entry.png, byte-identical across two runs",
+      "Public GitHub repo owned by the entrant, created after the contest opened, with an OSI-approved license",
+      "AI coding-session transcript starting after the contest opened",
+      "Every entry must be signed by the account's linked Solana wallet (message 'make.fun entry v1')"
+    ]
+  },
+  "mcp_servers": [
+    "github"
+  ],
+  "declared": {
+    "repo_url": "https://github.com/dengchengning-ops/makefun-news-image-20261205",
+    "repo_head_at_package_time": "3f9985eb97c673b92fc91c3b6b2a7178655153d6",
+    "head_warning": "README with make.fun badges pushed 2026-12-06 11:26 CST (commit 3f9985eb). Submit with this head SHA.",
+    "entry_files": [
+      "main.py",
+      "build_image.py",
+      "entry.png",
+      "README.md",
+      "LICENSE",
+      ".makefun/owner.json"
+    ],
+    "entry_png_sha256": "315bc0f51ea89583dfda906219a4defed7842216c63b0e099d444e150176f38f",
+    "entry_png_bytes": 128103,
+    "wallet": "Cc1DtGBB7qKgvBtsJoSk2eMoJaPEuUUfBsTVxuDUFirk",
+    "github_account": "dengchengning-ops",
+    "makefun_account": "@calm-sparrow-59-5652",
+    "deadline": "2026-12-07T00:00:00Z (08:00 Beijing)"
+  },
+  "context": [
+    {
+      "file": "session-main.jsonl",
+      "lines": 443,
+      "source_lines": "1761-2203",
+      "source_session": "077d12df-e3a4-460b-a268-38134d0a946f",
+      "range": "2026-12-05T23:58:29Z to 2026-12-06T01:21:53Z",
+      "sha256": "7f62c38d69da22a75aaaf7cfdb790434b0fad3f27a0973e0067cf4082211a17f"
+    },
+    {
+      "file": "session-image-refresh.jsonl",
+      "lines": 299,
+      "source_session": "1edbabfd-13aa-4aa5-9961-48030d4f5d68",
+      "range": "2026-12-06T00:08:47Z to 2026-12-06T00:13:03Z",
+      "note": "Sub-agent session that refreshed entry.png with full-day 5 December news.",
+      "sha256": "6ca93da8b7e84f0f3d73e83faf4bd64e16640df4adbcc7e994c6fbedad6e6335"
+    }
+  ],
+  "limitations": [
+    "Loose-file transcript: usage records are NOT included (usage lives in the local Muse database; only the official CLI --muse-usage export contains them). The official CLI bundle is the safer route and was blocked twice by a system security check.",
+    "Kaggle API tokens pasted in chat during the session were redacted to [REDACTED-KAGGLE-TOKEN] because they are credentials, not contest work. 15 values redacted in session-main.jsonl.",
+    "Main session truncated to the contest work (registration message through delivery of the submission checklist); later unrelated conversation is excluded."
+  ]
+}
